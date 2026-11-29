@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" role="img">
+<rect width="760" height="500" fill="#f3eee6"/>
+<rect width="760" height="44" fill="#9a3412"/>
+<text x="380" y="29" font-family="WenQuanYi Micro Hei, sans-serif" font-size="20" font-weight="700" fill="#fffdf8" text-anchor="middle">示意圖，非實際畫面</text>
+<rect x="50" y="90" width="660" height="360" rx="10" fill="#fff" stroke="#d9d0c3" stroke-width="1.5"/>
+<text x="70" y="150" font-family="WenQuanYi Micro Hei, sans-serif" font-size="22" font-weight="700" fill="#1c1915" text-anchor="start">你上傳與生成的內容</text>
+<text x="70" y="210" font-family="WenQuanYi Micro Hei, sans-serif" font-size="18" font-weight="700" fill="#9a3412" text-anchor="start">說明頁寫：權利在你這邊</text>
+<text x="70" y="270" font-family="WenQuanYi Micro Hei, sans-serif" font-size="18" font-weight="400" fill="#1c1915" text-anchor="start">可用於影片、社群、廣告</text>
+<text x="70" y="320" font-family="WenQuanYi Micro Hei, sans-serif" font-size="18" font-weight="400" fill="#5e574e" text-anchor="start">沒有規定必須署名</text>
+<text x="70" y="370" font-family="WenQuanYi Micro Hei, sans-serif" font-size="16" font-weight="400" fill="#5e574e" text-anchor="start">完整條款若還有其他限制：待確認</text>
+</svg>
