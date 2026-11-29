@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gemini Notebook（原 NotebookLM）操作教學｜AI 工具收藏站</title>
+    <meta name="description" content="逐項學會 Gemini Notebook：建立筆記本、加入來源、附引用的對話，以及語音摘要、影片摘要、心智圖、報告、資料表、學習卡、測驗、簡報、資訊圖表、共用和 Classroom。">
+    <link rel="canonical" href="https://liuhsukuan.github.io/ai-tools-collection/tools/gemini-notebook.html">
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../assets/style.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到主要內容</a>
+    <header class="site-header wrap">
+      <a class="brand" href="../index.html">AI 工具收藏站</a>
+      <nav class="nav" aria-label="主要">
+        <a href="../index.html">首頁</a>
+        <a href="gemini-notebook.html" aria-current="page">Gemini Notebook</a>
+      </nav>
+    </header>
+    <main id="main" class="wrap">
+      <header class="page-intro">
+        <p class="kicker">操作教學 · 難度入門 · 本站估計約 70 分鐘</p>
+        <h1>Gemini Notebook（原 NotebookLM）</h1>
+        <p class="lede">這一頁按功能分開教。你可以從目錄跳到現在要用的那一項，不必從頭做到尾。圖都是本站畫的線框，紅框是標註，不是軟體上原有的框。</p>
+        <nav aria-label="功能目錄">
+          <ul class="toc">
+            <li><a href="#prepare">開始前準備</a></li>
+            <li><a href="#create">建立筆記本</a></li>
+            <li><a href="#sources">加入來源</a></li>
+            <li><a href="#chat">對話與引用</a></li>
+            <li><a href="#notes">記事</a></li>
+            <li><a href="#audio">語音摘要</a></li>
+            <li><a href="#video">影片摘要</a></li>
+            <li><a href="#mindmap">心智圖</a></li>
+            <li><a href="#report">報告</a></li>
+            <li><a href="#table">資料表</a></li>
+            <li><a href="#flashcards">學習卡</a></li>
+            <li><a href="#quiz">測驗</a></li>
+            <li><a href="#slides">簡報</a></li>
+            <li><a href="#infographic">資訊圖表</a></li>
+            <li><a href="#share">共用</a></li>
+            <li><a href="#classroom">Classroom</a></li>
+            <li><a href="#faq">常見問題</a></li>
+            <li><a href="#appendix">更名與方案</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <section class="section panel" id="prepare">
+        <h2>開始前準備</h2>
+        <p><strong>這個功能做什麼。</strong>先確認你打開的是獨立產品 Gemini Notebook。它根據你上傳或匯入的來源回答，並附上可查的引用。Gemini 應用程式側欄也有筆記本，兩邊的來源會同步，但那不是同一個畫面：語音摘要、影片摘要、資訊圖表、簡報等工作室成品，不能在 Gemini 裡生成，要回到這個產品。</p>
+        <p><strong>在哪裡。</strong>瀏覽器開啟 <a href="https://notebook.google.com/">https://notebook.google.com/</a>。舊網址 notebooklm.google.com 會轉到這裡。</p>
+        <p><strong>怎麼操作。</strong></p>
+        <ol class="howto">
+          <li>用個人 Google 帳號登入。學校或公司帳戶要管理員先啟用，才打得開。</li>
+          <li>看網址列是不是 notebook.google.com。</li>
+          <li>準備你有權使用的資料，例如講義 PDF、投影片、要貼上的文字，或有字幕的公開影片。</li>
+        </ol>
+        <figure class="shot">
+          <img src="../assets/img/prepare.svg" width="760" height="500" alt="示意圖，非實際畫面。瀏覽器網址列寫著 notebook.google.com，旁邊標先確認網址，並列出要準備的講義與帳號。">
+          <figcaption>示意圖，非實際畫面。紅字是本站加的說明，不是網頁上的按鈕。</figcaption>
+        </figure>
+        <p class="remind"><strong>小提醒。</strong>不要上傳無權使用的文件。台灣在瀏覽器版的支援地區裡。教育頁寫，產品已在超過 200 個國家／地區推出；介面與一般輸出支援超過 50 種語言。</p>
+      </section>
+
+      <section class="section panel" id="create">
+        <h2>建立筆記本</h2>
+        <p><strong>這個功能做什麼。</strong>一個筆記本收一個主題的來源。各本彼此獨立，不能同時讀取另一本的資料。</p>
+        <p><strong>在哪裡。</strong>登入後的首頁。說明頁寫，建立時選的是「建立新筆記本」圖示。</p>
+        <p><strong>怎麼操作。</strong></p>
+        <ol class="howto">
+          <li>選「建立新筆記本」。</li>
+          <li>若出現加入來源的視窗，說明頁寫可選「上傳來源」。來源的做法見下一節，現在也可以先跳過，等一下再加。</li>
+        </ol>
+        <figure class="shot">
+          <img src="../assets/img/create-notebook.svg" width="760" height="500" alt="示意圖，非實際畫面。首頁上的建立新筆記本被紅框標出。">
+          <figcaption>示意圖，非實際畫面。紅框標的是說明頁寫的「建立新筆記本」。</figcaption>
+        </figure>
+        <p class="remind"><strong>小提醒。</strong>第一次把來源加進筆記本時，有時會自動做一次報告、學習卡、資訊圖表、簡報、語音摘要或影片摘要，而且不計入用量限制。</p>
+      </section>
+
+      <section class="section panel" id="sources">
+        <h2>加入來源</h2>
+        <p><strong>這個功能做什麼。</strong>來源是模型回答時用的材料。沒有放進來源的事，它不該當成事實來答。</p>
+        <p><strong>在哪裡。</strong>筆記本的來源區。說明頁寫，在左側選「新增來源」。</p>
+        <p><strong>怎麼操作。</strong></p>
+        <ol class="howto">
+          <li>選「新增來源」。</li>
+          <li>依手邊的檔案加入。官方支援：音訊（說明列了 MP3、WAV 等）、貼上的文字、Google 文件、最多 100 張的 Google 簡報、目前最多 10 萬個詞元的 Google 試算表、圖片、Word、txt、Markdown、PDF、CSV、PowerPoint、記事、符合資格的 Play 圖書或教科書（目前只支援文字）、網址、ePub、有字幕的公開 YouTube，以及 Gemini 對話（可當背景）。</li>
+          <li>若還沒有檔案，可用 Fast Research，依查詢從網路或你有權限的雲端硬碟找來源。Deep Research 會瀏覽大量網站並做成多頁報告再匯入，官方寫目前只給年滿 18 歲的使用者。</li>
+          <li>來源超過 5 個時會自動加標籤，也可以自己改分類。對話前可勾選或取消個別來源。</li>
+        </ol>
+        <figure class="shot">
+          <img src="../assets/img/add-sources.svg" width="760" height="500" alt="示意圖，非實際畫面。來源面板上的新增來源被紅框標出。">
+          <figcaption>示意圖，非實際畫面。紅框標的是「新增來源」。</figcaption>
+        </figure>
+        <p class="remind"><strong>小提醒。</strong>每個來源最多 50 萬字，上傳檔案最大 200 MB。免費版每個筆記本最多 50 個來源（筆記除外）。網址只抓該頁 HTML 文字，不匯入圖片、嵌入影片或巢狀網頁，也不支援付費牆。YouTube 只匯入字幕稿；近 72 小時內上傳、沒有字幕、沒有語音或不是公開影片，可能加不進去。影片後來被刪除或改成私人，來源會在 30 天內從筆記本移除。雲端硬碟的來源會自動同步，但不會匯入 Google 檔案裡的註腳或註解。</p>
+      </section>
+
+      <section class="section panel" id="chat">
+        <h2>對話與引用</h2>
+        <p><strong>這個功能做什麼。</strong>針對來源提問或下指示。回覆會引用來源裡的文字和圖片，而且只用來源提供的資料。</p>
+        <p><strong>在哪裡。</strong>筆記本的對話區。風格在「設定對話」裡調。</p>
+        <p><strong>怎麼操作。</strong></p>
+        <ol class="howto">
+          <li>在對話區輸入問題。問題愈具體，愈容易對到來源。</li>
+          <li>若只要用其中幾份，先在來源區勾選。</li>
+          <li>開啟「設定對話」。風格有三種：預設（一般研究與腦力激盪）、學習指引（適合教育內容）、自訂（指定風格或角色）。也可以設定回覆長度。</li>
+          <li>看到引用時，把游標移上去可看引文；點引用可到來源的上下文。說明頁是這樣寫的。</li>
+          <li>想留下這則回覆，可釘選或存成記事。說明中心的按鈕寫成「儲存為記事」。</li>
+        </ol>
+        <figure class="shot">
+          <img src="../assets/img/chat-citations.svg" width="760" height="500" alt="示意圖，非實際畫面。對話回覆旁的引用被紅框標出，旁邊寫點開看原文。">
+          <figcaption>示意圖，非實際畫面。紅框標的是回覆上的引用，不是一顆固定叫「引用」的按鈕。</figcaption>
+        </figure>
+        <p class="remind"><strong>小提醒。</strong>若要求它改寫來源裡沒有的情節，可能得到無法回答。行動應用程式的自然語音對話，目前只給年滿 18 歲，而且要在行動應用程式裡用。對話中搜尋網路、執行程式，或做出可下載的圖表、文件、圖片，官方稱為實驗功能，仍要自己查證。</p>
+      </section>
+
+      <section class="section panel" id="notes">
+        <h2>記事</h2>
+        <p><strong>這個功能做什麼。</strong>記事用來留下你自己的文字，或留下一則對話。存好之後會出現在來源區，可以再被引用，也可以拿去生成其他成品。</p>
+        <p><strong>在哪裡。</strong>來源區可以建立記事；對話回覆上則是「儲存為記事」。</p>
+        <p><strong>怎麼操作。</strong></p>
+        <ol class="howto">
+          <li>在來源區建立記事，自己寫或貼上文字。</li>
+          <li>或在對話回覆選「儲存為記事」。說明頁寫，存成記事時會保留表格和可點的引用。</li>
+          <li>要用它當依據時，在來源清單勾選這則記事。沒勾選的不會拿去問答或生成。</li>
+        </ol>
+        <figure class="shot">
+          <img src="../assets/img/notes.svg" width="760" height="500" alt="示意圖，非實際畫面。對話回覆上的儲存為記事，以及來源區的記事，都被紅框標出。">
+          <figcaption>示意圖，非實際畫面。紅框標的是「儲存為記事」，以及來源區裡的記事。</figcaption>
+        </figure>
+        <p class="remind"><strong>小提醒。</strong>貼上的文字也要是你有權使用的。若把記事匯出成 Google 文件，說明頁寫：文件裡之後的修改不會同步回筆記本，新檔也不會沿用筆記本的共用權限。行動版目前不能編輯記事，但可以查看、勾選，並用於問答。</p>
+      </section>
+
+      <section class="section panel" id="audio">
+        <h2>語音摘要</h2>
+        <p><strong>這個功能做什麼。</strong>把來源做成可聽的精華。主持人人數看你選的格式。官方寫，可使用超過 80 種語言生成。</p>
+        <p><strong>在哪裡。</strong>工作室面板的「語音摘要」。需要這本筆記本的編輯權限，才能生成或刪除。</p>
+        <p><strong>怎麼操作。</strong></p>
+        <ol class="howto">
+          <li>在工作室選「語音摘要」。生成在背景進行，可以同時做別的事。</li>
+          <li>選格式：深入探索（預設，兩位主持人）、摘要（單一講者約兩分鐘內）、評論、辯論。</li>
+          <li>可選語言，也可輸入提示詞，讓它聚焦某個主題。長度的短、預設、長只支援英文。</li>
+          <li>做好後可分享連結、跟整本筆記本一起共用，或下載音檔。</li>
+        </ol>
+        <figure class="shot">
+          <img src="../assets/img/audio-overview.svg" width="760" height="500" alt="示意圖，非實際畫面。工作室裡的語音摘要被紅框標出，旁邊列出四種格式。">
+          <figcaption>示意圖，非實際畫面。紅框標的是工作室裡的「語音摘要」。</figcaption>
+        </figure>
+        <p class="remind"><strong>小提醒。</strong>互動模式可以在聽的時候加入對話，官方寫目前只支援英文。聲音和內容可能不準，也不一定流暢。若來源含 Play 圖書的電子書，視出版社限制，可能無法下載。</p>
+      </section>
+
+      <section class="section panel" id="video">
+        <h2>影片摘要</h2>
+        <p><strong>這個功能做什麼。</strong>把來源做成影片，用畫面整理較複雜的內容。</p>
+        <p><strong>在哪裡。</strong>工作室的「影片摘要」。行動版可能無法完整支援。</p>
+        <p><strong>怎麼操作。</strong></p>
+        <ol class="howto">
+          <li>在工作室選「影片摘要」。</li>
+          <li>選格式：說明影片（條理分明的詳盡摘要）、簡短影片（約 60 秒）、或電影級（較沉浸；只給年滿 18 歲，而且只支援英文旁白）。</li>
+          <li>可選旁白語言。視覺風格有年齡限制，而且不含電影級與簡短影片。</li>
+          <li>做好後可分享或下載。</li>
+        </ol>
+        <figure class="shot">
+          <img src="../assets/img/video-overview.svg" width="760" height="500" alt="示意圖，非實際畫面。工作室裡的影片摘要被紅框標出，旁邊列出三種格式。">
+          <figcaption>示意圖，非實際畫面。紅框標的是「影片摘要」。</figcaption>
+        </figure>
+        <p class="remind"><strong>小提醒。</strong>生成有時要 30 分鐘以上。內容和畫面可能不準。</p>
+      </section>
+
+      <section class="section panel" id="mindmap">
+        <h2>心智圖</h2>
+        <p><strong>這個功能做什麼。</strong>把來源收成樹狀圖，看出主要主題和相關概念。</p>
+        <p><strong>在哪裡。</strong>說明頁寫，可在對話選「心智圖」；做好後出現在工作室，並以記事的形式留在那裡。</p>
+        <p><strong>怎麼操作。</strong></p>
+        <ol class="howto">
+          <li>選「心智圖」。</li>
+          <li>用縮放看不同區域，展開或收合分支。</li>
+          <li>點一個節點，就可以在對話裡追問那個主題。</li>
+          <li>可下載，或把整本筆記本共用出去，對方就能在工作室載入同一張圖。</li>
+        </ol>
+        <figure class="shot">
+          <img src="../assets/img/mind-map.svg" width="760" height="500" alt="示意圖，非實際畫面。樹狀圖上的一個節點被紅框標出，旁邊寫點節點再問。">
+          <figcaption>示意圖，非實際畫面。紅框標的是可以點了再問的節點。</figcaption>
+        </figure>
+        <p class="remind"><strong>小提醒。</strong>行動應用程式目前不支援心智圖。圖上的資訊未必正確，要再查證。建立數量有限制。</p>
+      </section>
+
+      <section class="section panel" id="report">
+        <h2>報告</h2>
+        <p><strong>這個功能做什麼。</strong>依來源整理成一份報告，方便一次讀完重點。</p>
+        <p><strong>在哪裡。</strong>工作室的「報告」。</p>
+        <p><strong>怎麼操作。</strong></p>
+        <ol class="howto">
+          <li>自己建立，或選常見問題、研讀指南、簡介文件，或 AI 建議的類型。</li>
+          <li>要帶走時，說明頁寫可選「匯出至文件」。</li>
+          <li>若報告裡有多個資料表，可選「匯出為試算表」，各表會進到 Google 試算表的不同分頁。</li>
+        </ol>
+        <figure class="shot">
+          <img src="../assets/img/report.svg" width="760" height="500" alt="示意圖，非實際畫面。工作室裡的報告被紅框標出，旁邊列出常見問題、研讀指南和簡介文件。">
+          <figcaption>示意圖，非實際畫面。紅框標的是「報告」。</figcaption>
+        </figure>
+        <p class="remind"><strong>小提醒。</strong>匯出後在 Google 文件或試算表裡的修改，不會同步回 Gemini Notebook，也不會沿用筆記本的共用權限。若要看生成時用的提示詞，說明頁寫可在構件的選單裡選「查看自訂提示詞」。</p>
+      </section>
+
+      <section class="section panel" id="table">
+        <h2>資料表</h2>
+        <p><strong>這個功能做什麼。</strong>把來源整理成表格，並可指定想要的列和欄。</p>
+        <p><strong>在哪裡。</strong>工作室的「資料表」。</p>
+        <p><strong>怎麼操作。</strong></p>
+        <ol class="howto">
+          <li>在工作室點「資料表」即可生成。</li>
+          <li>若要自訂，說明頁寫可點鉛筆圖示：選語言，或用提示詞描述列和欄。</li>
+          <li>選「匯出為試算表」時，表格在新試算表的第一個分頁，引用在第二個分頁。</li>
+        </ol>
+        <figure class="shot">
+          <img src="../assets/img/data-table.svg" width="760" height="500" alt="示意圖，非實際畫面。工作室裡的資料表被紅框標出，中間是一張寫著列與欄可自訂的表格。">
+          <figcaption>示意圖，非實際畫面。紅框標的是「資料表」。</figcaption>
+        </figure>
+        <p class="remind"><strong>小提醒。</strong>行動版目前暫不支援生成資料表。匯出後的試算表修改不會同步回來。</p>
+      </section>
+
+      <section class="section panel" id="flashcards">
+        <h2>學習卡</h2>
+        <p><strong>這個功能做什麼。</strong>把來源做成可以翻面的練習卡。</p>
+        <p><strong>在哪裡。</strong>工作室的「學習卡」。需要編輯權限才能生成或刪除。</p>
+        <p><strong>怎麼操作。</strong></p>
+        <ol class="howto">
+          <li>在工作室選「學習卡」。也可以先點鉛筆圖示再生成。</li>
+          <li>難度可選簡單、中等或困難。題數可選較少、標準或較多。提示詞用來指定對象和重點。</li>
+          <li>練習時可把卡片標成「學會了！」或「還要複習！」。完成後可以只看答錯的卡片。</li>
+          <li>可下載成 CSV。</li>
+        </ol>
+        <figure class="shot">
+          <img src="../assets/img/flashcards.svg" width="760" height="500" alt="示意圖，非實際畫面。工作室裡的學習卡被紅框標出，卡片下方寫著學會了和還要複習。">
+          <figcaption>示意圖，非實際畫面。紅框標的是「學習卡」。</figcaption>
+        </figure>
+        <p class="remind"><strong>小提醒。</strong>說明頁寫，離開後進度會留著，回來可以接續。生成在背景進行。Play 圖書來源可能因為出版社限制而無法下載。</p>
+      </section>
+
+      <section class="section panel" id="quiz">
+        <h2>測驗</h2>
+        <p><strong>這個功能做什麼。</strong>把來源做成題目，用來檢查自己有沒有讀懂。</p>
+        <p><strong>在哪裡。</strong>工作室的「測驗」。需要編輯權限才能生成或刪除。</p>
+        <p><strong>怎麼操作。</strong></p>
+        <ol class="howto">
+          <li>在工作室選「測驗」，或先用鉛筆圖示自訂再生成。</li>
+          <li>難度、題數和提示詞的選項，與學習卡相同：簡單／中等／困難，較少／標準／較多。</li>
+          <li>做題時，說明頁寫有「提示」，並可用左右方向看其他題。完成後可再做一次。</li>
+        </ol>
+        <figure class="shot">
+          <img src="../assets/img/quiz.svg" width="760" height="500" alt="示意圖，非實際畫面。工作室裡的測驗被紅框標出，中間是一題有兩個選項的題目。">
+          <figcaption>示意圖，非實際畫面。紅框標的是「測驗」。題目文字是本站畫的例子，不是軟體產出。</figcaption>
+        </figure>
+        <p class="remind"><strong>小提醒。</strong>題目仍可能和原文有落差，不確定時回到來源核對，不要只背測驗上的句子。</p>
+      </section>
+
+      <section class="section panel" id="slides">
+        <h2>簡報</h2>
+        <p><strong>這個功能做什麼。</strong>依來源做成簡報，可在產品內播放，也可下載。</p>
+        <p><strong>在哪裡。</strong>工作室的「投影片簡報」。官方寫目前只給年滿 18 歲的使用者。行動版也有，但可能和電腦版不同。</p>
+        <p><strong>怎麼操作。</strong></p>
+        <ol class="howto">
+          <li>選「投影片簡報」。</li>
+          <li>選格式、輸出語言、長度和來源，並用提示詞說明要怎樣的簡報。</li>
+          <li>可先檢查大綱再生成。說明頁寫，選了「繼續」之後就不能再改那份大綱。也可以選「立即生成」或「稍後生成」；選稍後生成的，不會先有大綱。</li>
+          <li>做好後可在站內選「開始投影播放」，或下載 PDF、PowerPoint（.pptx）。</li>
+          <li>若要改，說明頁寫可對各張投影片下修訂指示，再選「生成修訂版簡報」。</li>
+        </ol>
+        <figure class="shot">
+          <img src="../assets/img/slides.svg" width="760" height="500" alt="示意圖，非實際畫面。工作室裡的投影片簡報被紅框標出，旁邊有兩張簡報縮圖。">
+          <figcaption>示意圖，非實際畫面。紅框標的是「投影片簡報」。</figcaption>
+        </figure>
+        <p class="remind"><strong>小提醒。</strong>簡報是 AI 生成，圖像和資訊可能有錯。說明頁寫，下修訂指示時目前不會再參照來源。公開分享只適用個人帳戶。</p>
+      </section>
+
+      <section class="section panel" id="infographic">
+        <h2>資訊圖表</h2>
+        <p><strong>這個功能做什麼。</strong>把來源裡較複雜的資訊做成一張圖。</p>
+        <p><strong>在哪裡。</strong>工作室的「資訊圖表」。官方寫目前只給年滿 18 歲的使用者。</p>
+        <p><strong>怎麼操作。</strong></p>
+        <ol class="howto">
+          <li>在工作室選「資訊圖表」，或先用鉛筆圖示自訂。</li>
+          <li>可選輸出語言、詳細程度（精簡、標準、詳細 Beta）、方向（正方形、直向、橫向）。年滿 18 歲還可以選視覺風格。</li>
+          <li>可下載 PNG，或分享。</li>
+        </ol>
+        <figure class="shot">
+          <img src="../assets/img/infographic.svg" width="760" height="500" alt="示意圖，非實際畫面。工作室裡的資訊圖表被紅框標出，旁邊是三根高低不同的長條。">
+          <figcaption>示意圖，非實際畫面。紅框標的是「資訊圖表」。長條圖是本站畫的示意，不是資料。</figcaption>
+        </figure>
+        <p class="remind"><strong>小提醒。</strong>圖像和資訊可能有錯，生成可能要幾分鐘。公開分享只適用個人帳戶，不支援 Workspace Enterprise 或 Education 帳戶。</p>
+      </section>
+
+      <section class="section panel" id="share">
+        <h2>共用</h2>
+        <p><strong>這個功能做什麼。</strong>把筆記本或做好的成品給別人看。權限分檢視者和編輯者。</p>
+        <p><strong>在哪裡。</strong>說明頁寫，開啟筆記本後選「共用」。</p>
+        <p><strong>怎麼操作。</strong></p>
+        <ol class="howto">
+          <li>選「共用」。</li>
+          <li>加入對方的電子郵件，並選「檢視者」或「編輯者」。說明頁寫，檢視者是唯讀；編輯者可以看、新增或移除來源和記事，也可以再與別人共用。</li>
+          <li>個人 Gmail 帳戶最多可再與 50 位使用者共用，但不能與 Google 群組共用。</li>
+          <li>若要公開，對方看整本筆記本時仍須登入 Google 帳戶。公開的構件連結，官方寫即使未登入也可能查看。</li>
+        </ol>
+        <figure class="shot">
+          <img src="../assets/img/share.svg" width="760" height="500" alt="示意圖，非實際畫面。共用被紅框標出，視窗裡的檢視者也被紅框標出，旁邊還有編輯者。">
+          <figcaption>示意圖，非實際畫面。紅框標的是「共用」和「檢視者」。</figcaption>
+        </figure>
+        <p class="remind"><strong>小提醒。</strong>公開分享只適用個人帳戶，目前不支援 Workspace Enterprise 或 Education 帳戶。刪除該成品後，先前的分享連結會失效。與別人共用筆記本，不會改變對方自己的來源上限。</p>
+      </section>
+
+      <section class="section panel" id="classroom">
+        <h2>Classroom</h2>
+        <p><strong>這個功能做什麼。</strong>老師可以把筆記本指派給學生。學生用指定教材提問，但不能改教材，也不能自己生成工作室項目。</p>
+        <p><strong>在哪裡。</strong>Google Classroom。說明頁的標題是「建立及指派 Gemini Notebook」。管理員須先啟用存取權。</p>
+        <p><strong>怎麼操作。</strong></p>
+        <ol class="howto">
+          <li>老師在 Classroom 建立或附加筆記本，再指派給學生。</li>
+          <li>學生可以對話，也可以使用老師已經生成的工作室項目。</li>
+          <li>學生不能自己生成工作室項目，也不能新增或編輯來源。</li>
+        </ol>
+        <figure class="shot">
+          <img src="../assets/img/classroom.svg" width="760" height="500" alt="示意圖，非實際畫面。指派給學生被紅框標出，右側列出學生不可以自己生成工作室項目或修改來源。">
+          <figcaption>示意圖，非實際畫面。這不是 Classroom 的實際畫面，只標出指派後學生能做和不能做的事。</figcaption>
+        </figure>
+        <p class="remind"><strong>小提醒。</strong>這適合示範「教師備課、學生依指定教材提問」。老師可查看獲指派筆記本的洞察；若啟用 Gemini 活動記錄，也可以查看對話轉錄稿。學生交回來的內容仍要對過來源。</p>
+      </section>
+
+      <section class="section panel" id="faq">
+        <h2>常見問題</h2>
+        <h3>它說無法回答</h3>
+        <p>對話只用來源裡的資料。問題太寬、來源沒寫到，或要它做來源以外的創意改寫，都可能答不出來。把問題改具體，並確認有勾選相關來源。來源若含暴力、情色等敏感內容，也可能因為安全標記而無法回答。</p>
+        <h3>YouTube 或網址加不進去</h3>
+        <p>YouTube 要是有字幕的公開影片，而且要有語音。近 72 小時內上傳的可能不行。網址只抓該頁文字，付費牆、圖片和嵌入影片都不會進來。沒有語音的音訊也不支援。</p>
+        <h3>兩本筆記本的資料對不起來</h3>
+        <p>各本獨立，不能同時讀另一本。要放在一起用的資料，加進同一本。</p>
+        <h3>學生按了工作室沒有反應</h3>
+        <p>若筆記本是 Classroom 指派的，學生不能自己生成工作室項目，也不能改來源。請用老師已經做好的項目，或改在自己有編輯權的筆記本練習。</p>
+        <h3>手機上看不到心智圖、記事或資料表</h3>
+        <p>行動版對部分功能支援不完整。心智圖是明確不支援。說明頁另寫，目前暫不支援生成記事、心智圖、報告或資料表。記事在手機上可以查看和勾選，但不能編輯。</p>
+        <h3>簡報、資訊圖表或電影級影片沒有出現</h3>
+        <p>簡報和資訊圖表目前只給年滿 18 歲。電影級影片也是，而且只支援英文旁白。教育帳戶在管理員啟用後不受一般年齡限制，但這些功能仍可能只限 18 歲以上。</p>
+        <h3>做出來的和原文不一樣</h3>
+        <p>語音、影片、簡報和資訊圖表都可能不準。請點引用，或回到來源核對。不要把輸出當成醫療、法律或財務建議。</p>
+        <h3>學校帳號不能公開分享</h3>
+        <p>公開分享只適用個人帳戶，不支援 Workspace Enterprise 或 Education 帳戶。學校場面可改用「檢視者」或「編輯者」私下共用，或用 Classroom 指派。</p>
+      </section>
+
+      <section class="section panel" id="appendix">
+        <h2>附錄：更名與方案</h2>
+        <p>2026 年 7 月 16 日，NotebookLM 更名為 Gemini Notebook，仍是同一款產品。既有分享連結會轉址。舊網址 <a href="https://notebooklm.google.com/">notebooklm.google.com</a> 會轉到新站。</p>
+        <p><strong>方案可能變動，查核日期 <time datetime="2026-11-29">2026-11-29</time>。</strong>本頁不列月費。個人方案的價格以 Google AI／Google One 當頁為準。繁中教育頁沒有列出加購價格，而是寫聯絡業務專員。不要把其他語系頁面的金額當成台灣價格。</p>
+        <div class="table-wrap">
+          <table class="wide">
+            <caption>個人帳戶的筆記本與來源上限。官方註明可能會變動。</caption>
+            <thead>
+              <tr>
+                <th scope="col">項目</th>
+                <th scope="col">未搭配 AI 方案</th>
+                <th scope="col">Plus</th>
+                <th scope="col">Pro</th>
+                <th scope="col">Ultra（20 TB）</th>
+                <th scope="col">Ultra（30 TB）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">筆記本（每位使用者）</th>
+                <td>100</td>
+                <td>200</td>
+                <td>500</td>
+                <td>500</td>
+                <td>500</td>
+              </tr>
+              <tr>
+                <th scope="row">來源，筆記除外（每個筆記本）</th>
+                <td>50</td>
+                <td>100</td>
+                <td>300</td>
+                <td>500</td>
+                <td>600</td>
+              </tr>
+              <tr>
+                <th scope="row">筆記來源（每個筆記本）</th>
+                <td>500</td>
+                <td>500</td>
+                <td>500</td>
+                <td>600</td>
+                <td>600</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>不必付費即可用個人帳戶註冊，也可經 Google AI Plus、Pro、Ultra，或符合資格的 Workspace／教育授權升級。個人帳戶的對話與工作室生成按運算量計算，配額每 5 小時重設，直到每週上限。相對免費的標準限制：AI Plus 為 2 倍、AI Pro 為 4 倍；AI Ultra 視方案為 AI Pro 的 5 倍或 20 倍。進階共用只限付費使用者；自訂對話與數據分析則所有人都能用。</p>
+        <p>所有 Google Workspace for Education 版本都隨附，無須額外付費，但管理員要啟用，而且機構須有符合資格的版本。教育頁對符合資格機構列出的一欄是：最多 100 個筆記本、各 50 個來源、每天 50 次對話、語音摘要與影片摘要各每天最多 3、資訊圖表與 PDF 簡報各每天最多 3、測驗和學習卡每天最多 10。這不是每一種學校帳號的共通上限。Google AI Pro for Education 的較高額度包括 500 個筆記本、各 300 個來源、每天 500 次對話。完整對照看官方表格。</p>
+        <p>也可以經 Google Cloud 使用 Gemini Notebook for Enterprise 等方案，構件上限較高，並有 VPC-SC、IAM 等企業安全功能。一般 Workspace 已納入所有方案，符合資格的版本可以有更高額度。</p>
+        <h3>說明與教學</h3>
+        <ul class="link-list">
+          <li><a href="https://notebook.google.com/">官方網站</a></li>
+          <li><a href="https://notebook.google/">短網址 notebook.google</a></li>
+          <li><a href="https://support.google.com/gemininotebook/?hl=zh-Hant">說明中心（繁中）</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16206563?hl=zh-Hant">建立筆記本、工作室與共用</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16215270?hl=zh-Hant">新增來源</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16179559?hl=zh-Hant">對話與引用</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16262519?hl=zh-Hant">記事</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16212820?hl=zh-Hant">語音摘要</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16454555?hl=zh-Hant">影片摘要</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16212283?hl=zh-Hant">心智圖</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16958963?hl=zh-Hant">學習卡或測驗</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16757456?hl=zh-Hant">簡報</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16758265?hl=zh-Hant">資訊圖表</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16213268?hl=zh-Hant">方案上限</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/17670842?hl=zh-Hant">用量與 5 小時重設</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16337734?hl=zh-Hant">公司或學校帳戶</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/17003757?hl=zh-Hant">Gemini 應用程式中的筆記本</a></li>
+          <li><a href="https://support.google.com/edu/classroom/answer/16534159?hl=zh-Hant">在 Classroom 指派</a></li>
+          <li><a href="https://support.google.com/gemininotebook/answer/16296687?hl=zh-Hant">行動應用程式支援的功能</a></li>
+          <li><a href="https://edu.google.com/intl/ALL_tw/ai-gemini-notebook/">Google for Education 繁中介紹</a></li>
+          <li><a href="https://workspace.google.com/intl/zh-TW/products/gemini-notebook/">Workspace 繁中產品頁</a></li>
+          <li><a href="https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/">更名公告（2026-07-16）</a></li>
+        </ul>
+      </section>
+    </main>
+    <footer class="site-footer wrap">
+      <p><a href="../index.html">回到首頁</a></p>
+      <p>查核日期 <time datetime="2026-11-29">2026-11-29</time>。方案可能變動。圖皆為示意圖，非實際畫面。</p>
+    </footer>
+  </body>
+</html>
