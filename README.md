@@ -8,7 +8,9 @@
 
 ```
 index.html                      首頁：學習路徑與工具卡片
-tools/gemini-notebook.html      工具頁：逐項功能教學
+tools/gemini-notebook.html      Gemini Notebook 教學
+tools/runway.html               Runway 教學
+tools/suno.html                 Suno 教學
 assets/style.css                樣式
 assets/favicon.svg              圖示
 assets/img/                     自製 SVG 示意圖

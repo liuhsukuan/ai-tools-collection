@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Runway 操作教學｜AI 工具收藏站</title>
+    <meta name="description" content="逐項學會 Runway：用 Gen-4.5 從文字或圖片生成短片，用 Edit Studio 修改既有影片，並查看點數與使用權利。資料查核日期 2026-11-29。">
+    <link rel="canonical" href="https://liuhsukuan.github.io/ai-tools-collection/tools/runway.html">
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../assets/style.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到主要內容</a>
+    <header class="site-header wrap">
+      <a class="brand" href="../index.html">AI 工具收藏站</a>
+      <nav class="nav" aria-label="主要">
+        <a href="../index.html">首頁</a>
+        <a href="gemini-notebook.html">Gemini Notebook</a>
+        <a href="runway.html" aria-current="page">Runway</a>
+        <a href="suno.html">Suno</a>
+      </nav>
+    </header>
+    <main id="main" class="wrap">
+      <header class="page-intro">
+        <p class="kicker">操作教學 · 難度入門 · 本站估計約 60 分鐘</p>
+        <h1>Runway</h1>
+        <p class="lede">Runway 是影片與影像的生成工具。這一頁只寫 2026-11-29 在官網與說明中心查到的功能。查不到逐步按鈕的地方會標「待確認」。</p>
+        <nav aria-label="功能目錄">
+          <ul class="toc">
+            <li><a href="#prepare">開始前準備</a></li>
+            <li><a href="#text-video">文字生成影片</a></li>
+            <li><a href="#image-video">圖片生成影片</a></li>
+            <li><a href="#edit">Edit Studio</a></li>
+            <li><a href="#credits">點數</a></li>
+            <li><a href="#rights">使用權利</a></li>
+            <li><a href="#faq">常見問題</a></li>
+            <li><a href="#plans">方案</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <section class="section panel" id="prepare">
+        <h2>開始前準備</h2>
+        <p><strong>這個功能做什麼。</strong>先進入 Runway，並知道免費方案能試到哪裡。產品頁寫，可以從文字、圖片或既有片段生成、編輯、延長影片。</p>
+        <p><strong>在哪裡。</strong>說明頁的操作入口是 <a href="https://app.runwayml.com/">app.runwayml.com</a>。產品介紹在 <a href="https://runway.com/product/ai-video-generator">AI video generator</a>。</p>
+        <p><strong>怎麼操作。</strong></p>
+        <ol class="howto">
+          <li>用瀏覽器打開 app.runwayml.com，並登入。手機 App 的下載頁這次沒有另核，不放商店連結。</li>
+          <li>若還沒付費，免費方案是 USD 0／月，給 125 點，而且只用一次。說明中心寫這 125 點不會過期。</li>
+          <li>要使用 Gen-4.5，說明頁寫需要 Standard 或更高方案。</li>
+        </ol>
+        <figure class="shot">
+          <img src="../assets/img/runway-prepare.svg" width="760" height="500" alt="示意圖，非實際畫面。網址列寫著 app.runwayml.com，並標出要先登入。">
+          <figcaption>示意圖，非實際畫面。紅框只標網址，不是登入按鈕的正式名稱。</figcaption>
+        </figure>
+        <p class="remind"><strong>小提醒。</strong>產品頁寫，免費方案做出的圖片會帶一個小浮水印；Runway 自己的模型在每個方案都會加上 C2PA 內容憑證。付費的 Standard 方案則寫 No watermarks。這兩句同時出現，圖片以外的浮水印範圍標「待確認」。</p>
+        <p>來源：<a href="https://runway.com/product/ai-video-generator">產品頁</a>、<a href="https://runway.com/pricing">定價頁</a>、<a href="https://help.runwayml.com/hc/en-us/articles/46974685288467-Creating-with-Gen-4-5">Creating with Gen-4.5</a></p>
+      </section>
+
+      <section class="section panel" id="text-video">
+        <h2>文字生成影片</h2>
+        <p><strong>這個功能做什麼。</strong>Gen-4.5 目前提供 Text to Video 與 Image to Video。文字生成時，提示要同時寫畫面裡有什麼，以及它怎麼動。說明頁寫，它較能執行複雜、有先後順序的指示，例如鏡頭、構圖、事件時間和氣氛。</p>
+        <p><strong>在哪裡。</strong>到 Apps View，在畫面上方的搜尋選單輸入 Gen-4.5。也可以在 Tool Mode 選 Video 之後，用模型選單找到 Gen-4.5。</p>
+        <p><strong>怎麼操作。</strong></p>
+        <ol class="howto">
+          <li>只輸入文字提示，描述場景的視覺元素和動作。</li>
+          <li>生成前檢查 Aspect Ratio、Duration。長度可選 2 到 10 秒。FPS 在 Advanced settings，可選 24 或 25。</li>
+          <li>按說明頁寫的 Generate。</li>
+          <li>完成後，輸出右側下方可以收藏、放大或下載。左側下方的 Use 可以接著處理這段結果。</li>
+        </ol>
+        <figure class="shot">
+          <img src="../assets/img/runway-text-video.svg" width="760" height="500" alt="示意圖，非實際畫面。文字提示在左側，Generate 被紅框標出。">
+          <figcaption>示意圖，非實際畫面。紅框標的是說明頁寫的 Generate，不是完整介面。</figcaption>
+        </figure>
+        <p class="remind"><strong>小提醒。</strong>文字生成影片的輸出比例，說明頁只列 16:9、1280×720。輸出是 720p。費用是每秒 12 點；對照表另寫 60 credits／5 秒，兩者相同。Gen-4.5 需要 Standard 以上。</p>
+        <p>來源：<a href="https://help.runwayml.com/hc/en-us/articles/46974685288467-Creating-with-Gen-4-5">Creating with Gen-4.5</a></p>
+      </section>
+
+      <section class="section panel" id="image-video">
+        <h2>圖片生成影片</h2>
+        <p><strong>這個功能做什麼。</strong>用一張圖當起點，再讓它動起來。說明頁寫，Image to Video 的提示應著重描述動作，而不是把畫面再描述一次。</p>
+        <p><strong>在哪裡。</strong>同樣是 Gen-4.5。輸入除了文字，還要一張圖。</p>
+        <p><strong>怎麼操作。</strong></p>
+        <ol class="howto">
+          <li>把圖片拖進提示視窗。</li>
+          <li>寫這張圖要怎麼動。</li>
+          <li>Aspect Ratio 預設會配合圖片，也可以改，用來裁切輸入。可選 16:9、9:16、1:1、4:3、3:4、21:9，對應的像素說明頁有列出。</li>
+          <li>Duration 仍是 2 到 10 秒，然後按 Generate。</li>
+        </ol>
+        <figure class="shot">
+          <img src="../assets/img/runway-image-video.svg" width="760" height="500" alt="示意圖，非實際畫面。拖入圖片的區域被紅框標出，旁邊寫提示只寫怎麼動。">
+          <figcaption>示意圖，非實際畫面。紅框表示把圖片拖進提示視窗，不是一顆固定按鈕名。</figcaption>
+        </figure>
+        <p class="remind"><strong>小提醒。</strong>需要連續多個動作時，說明頁建議把 Duration 拉長。輸出仍是 720p。Max、Unlimited（Legacy）和 Enterprise 可以在生成時改選 ProRes 或 PNG 序列，每秒比基本費用多 5 點。</p>
+        <p>來源：<a href="https://help.runwayml.com/hc/en-us/articles/46974685288467-Creating-with-Gen-4-5">Creating with Gen-4.5</a></p>
+      </section>
+
+      <section class="section panel" id="edit">
+        <h2>Edit Studio</h2>
+        <p><strong>這個功能做什麼。</strong>Edit Studio 用提示修改既有的實拍或生成影片，底層是 Aleph 2.0。說明頁列的用途包括換產品、換角色、改鏡頭、換或移除背景、移除物件、加入新元素，單鏡頭或多鏡頭最長 30 秒。</p>
+        <p><strong>在哪裡。</strong>在 Apps。說明頁的步驟是：從儀表板到 Apps，打開 Video，選 Edit Studio。也可以在 Apps 搜尋列輸入 edit studio。</p>
+        <p><strong>怎麼操作。</strong></p>
+        <ol class="howto">
+          <li>按 Upload 從裝置上傳，或按 Select 從 Runway 素材挑選，也可以直接拖進去。</li>
+          <li>影片須是常見比例、長於 2 秒且短於 30 秒（超過會自動修剪）、480p 到 1080p（建議 720p 或 1080p）、24 到 30fps（超過會降取樣），而且剪接不超過 10 個。11 個以上會出錯。</li>
+          <li>目前只有 Single edit。先在時間軸選一個能看清修改目標的 keyframe，再用短提示寫要改什麼，也可以加參考圖。</li>
+          <li>確認後按 Generate video。只改一段的話，點數只算那一段，不是整支片。</li>
+        </ol>
+        <figure class="shot">
+          <img src="../assets/img/runway-edit-studio.svg" width="760" height="500" alt="示意圖，非實際畫面。Upload 與 Generate video 被標出，路徑寫著 Apps、Video、Edit Studio。">
+          <figcaption>示意圖，非實際畫面。按鈕名 Upload、Select、Generate video 來自說明頁。</figcaption>
+        </figure>
+        <p class="remind"><strong>小提醒。</strong>Aleph 2.0 的費用，Edit Studio 說明寫每秒 28 點、最少 56 點；定價對照表寫 140 credits／5 秒，兩者相符。Keyframe 預覽若改用別的圖像模型，點數另計：說明頁寫 Nano Banana Pro 每張 20 點、GPT Image 2 每張 5 點、Gen-4 Image 每張 8 點。Multi-edit 與 Expand 說明頁寫 coming soon，現在不能當成已可用。</p>
+        <p>來源：<a href="https://help.runwayml.com/hc/en-us/articles/51683104370451-Creating-with-Edit-Studio">Creating with Edit Studio</a></p>
+      </section>
+
+      <section class="section panel" id="credits">
+        <h2>點數</h2>
+        <p><strong>這個功能做什麼。</strong>點數是生成圖片、影片和聲音時扣的單位。模型、長度、解析度不同，扣的點數就不同。生成或編輯前，Runway 會先顯示總費用。</p>
+        <p><strong>在哪裡。</strong>定價頁與帳號裡的 Plans &amp; Billing。這次沒有讀到 Plans &amp; Billing 的逐步畫面，按鈕路徑標「待確認」。</p>
+        <p><strong>怎麼操作。</strong></p>
+        <ol class="howto">
+          <li>生成前看畫面上顯示的點數，再決定要不要做。</li>
+          <li>不夠時，說明中心寫可在 Plans &amp; Billing 加購，最少 1,000 點。加購的點數不會過期。</li>
+          <li>Standard 和 Pro 的每月點數不累積，會在帳單日後 24 小時內重置。Max 最多可把一個月沒用完的點數延到下個月。</li>
+        </ol>
+        <figure class="shot">
+          <img src="../assets/img/runway-credits.svg" width="760" height="500" alt="示意圖，非實際畫面。列出 Gen-4.5 每秒 12 點，以及 Aleph 2.0 每秒 28 點。">
+          <figcaption>示意圖，非實際畫面。數字來自 2026-11-29 的說明頁與定價頁，不是按鈕。</figcaption>
+        </figure>
+        <p class="remind"><strong>小提醒。</strong>免費方案的 125 點只用一次，而且不會過期。定價頁另寫 Gen-4 Image 1080p 是每張 8 點、Gen-4 Image Turbo 是每張 2 點。純圖片生成要點哪一顆按鈕，這次沒有讀到逐步說明，標「待確認」。</p>
+        <p>來源：<a href="https://runway.com/pricing">定價頁</a>、<a href="https://runway.com/product/ai-video-generator">產品頁</a></p>
+      </section>
+
+      <section class="section panel" id="rights">
+        <h2>使用權利</h2>
+        <p><strong>這個功能做什麼。</strong>說明你和 Runway 之間，誰保有上傳與生成內容的權利。這不是各國著作權局會不會登記的保證。</p>
+        <p><strong>在哪裡。</strong>說明中心的 Usage rights。使用條款頁是 <a href="https://runway.com/terms-of-use">terms-of-use</a>。</p>
+        <p><strong>官方原意。</strong>說明頁寫：在你和 Runway 之間，你保有上傳與生成內容的所有權和權利。你可以用這些內容，Runway 不另加非商用限制。例子包括 YouTube、Instagram Reels、TikTok、社群貼文、影展和產品廣告。沒有規定必須署名；署名只是他們歡迎，不是義務。</p>
+        <figure class="shot">
+          <img src="../assets/img/runway-rights.svg" width="760" height="500" alt="示意圖，非實際畫面。文字寫說明頁所載，生成內容的權利在使用者這邊。">
+          <figcaption>示意圖，非實際畫面。使用權利沒有一顆操作按鈕，這張圖不代表權利畫面。</figcaption>
+        </figure>
+        <p class="remind"><strong>小提醒。</strong>產品頁的 FAQ 也寫，你在 Runway 做的東西是你的，包含免費方案。若條款與這篇 FAQ 之後改寫不一致，以你讀到的條款頁為準。這次沒有逐條對完整條款，條款裡若還有其他限制，標「待確認」。</p>
+        <p>來源：<a href="https://help.runwayml.com/hc/en-us/articles/18927776141715-Usage-rights">Usage rights</a>、<a href="https://runway.com/product/ai-video-generator">產品頁 FAQ</a></p>
+      </section>
+
+      <section class="section panel" id="faq">
+        <h2>常見問題</h2>
+        <h3>免費方案能不能做 Gen-4.5？</h3>
+        <p>不能。Gen-4.5 的說明頁寫需要 Standard 或更高。免費方案產品頁寫可以做圖片、配音、和 Characters 對話，以及用 Runway 模型把既有影片放大、做場景。Characters 的逐步操作這次沒有讀到，標「待確認」。</p>
+        <h3>一段太短，怎麼接長？</h3>
+        <p>產品頁寫，單次生成是短片。要加長可用 Extend，再用 Workflows 把多次生成接起來；也可用參考維持角色和場景一致。Extend 和 Workflows 的逐步按鈕這次沒有讀到，標「待確認」。</p>
+        <h3>Gen-3 還能用嗎？</h3>
+        <p>不能。說明頁寫 Gen-3 Alpha 已在 2026-07-08 停用，Gen-3 Alpha Turbo 已在 2026-07-30 停用。文字與圖片生成影片改看 Gen-4.5；既有影片的修改改看 Edit Studio 的 Aleph 2.0。</p>
+        <h3>Agent 要怎麼點？</h3>
+        <p>產品頁寫可以像跟劇組說明一樣 brief Agent，它會規劃鏡頭，並從包含 Runway 自己模型在內的 50 多個影片、圖像、聲音模型裡挑選。逐步按鈕這次沒有讀到，標「待確認」。</p>
+        <p>來源：<a href="https://runway.com/product/ai-video-generator">產品頁</a>、<a href="https://help.runwayml.com/hc/en-us/articles/33350169138323-Creating-with-video-to-video-on-Gen-3-Alpha-and-Turbo">Gen-3 停用說明</a></p>
+      </section>
+
+      <section class="section panel" id="plans">
+        <h2>方案</h2>
+        <p><strong>方案可能變動，查核日期 <time datetime="2026-11-29">2026-11-29</time>。</strong>金額是美元。當天定價頁停在年繳檢視，每張卡同時出現兩個「／月」數字，並寫 Extra 30% off first year。頁首另寫 Black Friday：save 44% vs. monthly，Ends Dec 1。月繳切換後的單價這次沒有單獨看到，標「待確認」。</p>
+        <div class="table-wrap">
+          <table class="wide">
+            <caption>2026-11-29 定價頁年繳檢視看到的數字。幣別為美元。</caption>
+            <thead>
+              <tr>
+                <th scope="col">方案</th>
+                <th scope="col">頁面上的兩個月費</th>
+                <th scope="col">點數</th>
+                <th scope="col">頁面還寫到</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Free</th>
+                <td>USD 0／月</td>
+                <td>125 點，一次</td>
+                <td>一組可試的生成模型；5GB</td>
+              </tr>
+              <tr>
+                <th scope="row">Standard</th>
+                <td>USD 12 與 USD 8.40／月</td>
+                <td>每月 625 點</td>
+                <td>年繳可省 USD 79／年；無浮水印；最多 3 個專案；20GB；4K 放大</td>
+              </tr>
+              <tr>
+                <th scope="row">Pro</th>
+                <td>USD 28 與 USD 19.60／月</td>
+                <td>每月 2250 點</td>
+                <td>年繳可省 USD 184／年；最多 5 個專案；1 個 Brand Kit；1 個自訂聲音；100GB</td>
+              </tr>
+              <tr>
+                <th scope="row">Max</th>
+                <td>USD 76 與 USD 53.20／月</td>
+                <td>每月 9500 點</td>
+                <td>未用完的點數可延 1 個月；最多 10 個專案；500GB；可輸出 HDR、ProRes、影像序列</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Standard 以上寫可使用全部 AI 影片與圖像模型，也有音樂、聲音與音效生成。可以隨時升級，差價按比例計算，多的點數立刻給。降級時，未用餘額會抵下次帳單，目前方案維持到該期結束。Team、Enterprise 與 API 的價格這次沒有展開，標「待確認」。</p>
+        <p>來源：<a href="https://runway.com/pricing">定價頁</a></p>
+      </section>
+    </main>
+    <footer class="site-footer wrap">
+      <p><a href="../index.html">回到首頁</a></p>
+      <p>查核日期 <time datetime="2026-11-29">2026-11-29</time>。方案可能變動。圖皆為示意圖，非實際畫面。</p>
+    </footer>
+  </body>
+</html>
